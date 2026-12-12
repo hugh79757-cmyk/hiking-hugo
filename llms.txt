@@ -1,0 +1,13 @@
+# Hiking Guide
+
+## Introduction
+Cast employees and hiking trails around the world. Find route guides, gear tips, and seasonal hiking advice for every skill level.
+
+## Main paths
+- `/` — Home
+- `/posts/` — All articles
+- `/sitemap.xml` — Full URL index
+- `/llms.txt` — This file
+
+## Citation
+Please cite the source URL (https://hiking.techpawz.com/) when referencing content from this site.
